@@ -1,6 +1,6 @@
 <div align="center">
 
-![Anyachkaaaaa — monochrome anime banner](assets/bannerProfile.gif)
+![Anyachkaaaaa — monochrome anime banner](assets/bannerProfile-mono.gif)
 
 ### ANYACHKAAAAA
 **Software Developer** · backend / AI / game development
