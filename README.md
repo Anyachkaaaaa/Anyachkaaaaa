@@ -11,17 +11,17 @@
 `BACKEND` · `FULLSTACK` · `AI` · `GAME DEVELOPMENT`
 
 <a href="https://t.me/Anyachkaaaaa">
-<img src="https://img.shields.io/badge/TELEGRAM-181818?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram">
+<img src="assets/telegram-badge.svg" alt="Telegram">
 </a>
 <a href="https://github.com/Anyachkaaaaa">
-<img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+<img src="assets/github-badge.svg" alt="GitHub">
 </a>
 
 </div>
 
 ---
 
-## 01 / LANGUAGES
+## LANGUAGES
 
 <p>
 <code>Python</code>
@@ -37,7 +37,7 @@
 <code>PHP</code>
 </p>
 
-## 02 / BACKEND & FRAMEWORKS
+## BACKEND & FRAMEWORKS
 
 <p>
 <code>Node.js</code>
@@ -51,7 +51,7 @@
 <code>ASP.NET</code>
 </p>
 
-## 03 / FRONTEND
+## FRONTEND
 
 <p>
 <code>React</code>
@@ -65,7 +65,7 @@
 <code>Zustand</code>
 </p>
 
-## 04 / DATABASES & ORM
+## DATABASES & ORM
 
 <p>
 <code>PostgreSQL</code>
@@ -79,7 +79,7 @@
 <code>TypeORM</code>
 </p>
 
-## 05 / MESSAGING & APIs
+## MESSAGING & APIs
 
 <p>
 <code>RabbitMQ</code>
@@ -91,7 +91,7 @@
 <code>gRPC</code>
 </p>
 
-## 06 / CLOUD & RUNTIME
+## CLOUD & RUNTIME
 
 <p>
 <code>Firebase</code>
@@ -101,7 +101,7 @@
 <code>pnpm</code>
 </p>
 
-## 07 / DEVOPS & TOOLS
+## DEVOPS & TOOLS
 
 <p>
 <code>Git</code>
@@ -116,7 +116,7 @@
 <code>Gradle</code>
 </p>
 
-## 08 / DESKTOP & GAME DEVELOPMENT
+## DESKTOP & GAME DEVELOPMENT
 
 <p>
 <code>Electron</code>
@@ -126,7 +126,7 @@
 <code>Fabric</code>
 </p>
 
-## 09 / AI & SOFTWARE ENGINEERING
+## AI & SOFTWARE ENGINEERING
 
 <p>
 <code>OpenAI</code>
